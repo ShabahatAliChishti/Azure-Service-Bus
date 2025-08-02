@@ -1,0 +1,10 @@
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\bin\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.deps.json
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\bin\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.dll
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\bin\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.pdb
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\obj\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.csproj.AssemblyReference.cache
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\obj\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\obj\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.AssemblyInfoInputs.cache
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\obj\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.AssemblyInfo.cs
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\obj\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.csproj.CoreCompileInputs.cache
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\obj\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.dll
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.MessageEntities\obj\Debug\netcoreapp3.1\WorkingWithMessages.MessageEntities.pdb

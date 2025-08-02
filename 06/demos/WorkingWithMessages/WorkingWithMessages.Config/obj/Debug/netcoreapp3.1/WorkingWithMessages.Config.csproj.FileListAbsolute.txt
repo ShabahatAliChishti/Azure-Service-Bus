@@ -1,0 +1,10 @@
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\bin\Debug\netcoreapp3.1\WorkingWithMessages.Config.deps.json
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\bin\Debug\netcoreapp3.1\WorkingWithMessages.Config.dll
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\bin\Debug\netcoreapp3.1\WorkingWithMessages.Config.pdb
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\obj\Debug\netcoreapp3.1\WorkingWithMessages.Config.csproj.AssemblyReference.cache
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\obj\Debug\netcoreapp3.1\WorkingWithMessages.Config.GeneratedMSBuildEditorConfig.editorconfig
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\obj\Debug\netcoreapp3.1\WorkingWithMessages.Config.AssemblyInfoInputs.cache
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\obj\Debug\netcoreapp3.1\WorkingWithMessages.Config.AssemblyInfo.cs
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\obj\Debug\netcoreapp3.1\WorkingWithMessages.Config.csproj.CoreCompileInputs.cache
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\obj\Debug\netcoreapp3.1\WorkingWithMessages.Config.dll
+C:\Demos\ServiceBus\ASBID\WorkingWithMessages\WorkingWithMessages.Config\obj\Debug\netcoreapp3.1\WorkingWithMessages.Config.pdb

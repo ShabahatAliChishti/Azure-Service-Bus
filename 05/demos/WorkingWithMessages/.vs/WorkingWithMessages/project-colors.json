@@ -1,0 +1,31 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "c5f87ed7-848d-410e-bd3b-8e0fd8af104a": {
+      "ProjectGuid": "c5f87ed7-848d-410e-bd3b-8e0fd8af104a",
+      "DisplayName": "WorkingWithMessages.Receiver",
+      "ColorIndex": 0
+    },
+    "ef5d8077-4512-45c9-ac45-a02d60ebc602": {
+      "ProjectGuid": "ef5d8077-4512-45c9-ac45-a02d60ebc602",
+      "DisplayName": "WorkingWithMessages.Sender",
+      "ColorIndex": 1
+    },
+    "30b47d8d-8514-4df5-921e-07ec8a63bafd": {
+      "ProjectGuid": "30b47d8d-8514-4df5-921e-07ec8a63bafd",
+      "DisplayName": "WorkingWithMessages.Config",
+      "ColorIndex": 2
+    },
+    "95a06533-2638-4c24-85c5-1a022fbce557": {
+      "ProjectGuid": "95a06533-2638-4c24-85c5-1a022fbce557",
+      "DisplayName": "WorkingWithMessages.MessageEntities",
+      "ColorIndex": 3
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    }
+  },
+  "NextColorIndex": 4
+}

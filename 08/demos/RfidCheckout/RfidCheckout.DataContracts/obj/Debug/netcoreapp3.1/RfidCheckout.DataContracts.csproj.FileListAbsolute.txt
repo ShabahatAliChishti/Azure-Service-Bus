@@ -1,0 +1,10 @@
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\bin\Debug\netcoreapp3.1\RfidCheckout.DataContracts.deps.json
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\bin\Debug\netcoreapp3.1\RfidCheckout.DataContracts.dll
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\bin\Debug\netcoreapp3.1\RfidCheckout.DataContracts.pdb
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\obj\Debug\netcoreapp3.1\RfidCheckout.DataContracts.csproj.AssemblyReference.cache
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\obj\Debug\netcoreapp3.1\RfidCheckout.DataContracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\obj\Debug\netcoreapp3.1\RfidCheckout.DataContracts.AssemblyInfoInputs.cache
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\obj\Debug\netcoreapp3.1\RfidCheckout.DataContracts.AssemblyInfo.cs
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\obj\Debug\netcoreapp3.1\RfidCheckout.DataContracts.csproj.CoreCompileInputs.cache
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\obj\Debug\netcoreapp3.1\RfidCheckout.DataContracts.dll
+C:\Demos\ServiceBus\ASBID\RfidCheckout\RfidCheckout.DataContracts\obj\Debug\netcoreapp3.1\RfidCheckout.DataContracts.pdb

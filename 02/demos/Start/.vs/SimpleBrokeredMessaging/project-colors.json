@@ -1,0 +1,21 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "955788af-4fa5-422f-bfd4-270226129380": {
+      "ProjectGuid": "955788af-4fa5-422f-bfd4-270226129380",
+      "DisplayName": "SimpleBrokeredMessaging.ChatConsole",
+      "ColorIndex": 0
+    },
+    "da8b3d2c-0d45-4782-9c76-f4ba2644348c": {
+      "ProjectGuid": "da8b3d2c-0d45-4782-9c76-f4ba2644348c",
+      "DisplayName": "SimpleBrokeredMessaging.Receiver",
+      "ColorIndex": 1
+    },
+    "c9f235ac-b8be-4b2e-bbad-57eba038b531": {
+      "ProjectGuid": "c9f235ac-b8be-4b2e-bbad-57eba038b531",
+      "DisplayName": "SimpleBrokeredMessaging.Sender",
+      "ColorIndex": 2
+    }
+  },
+  "NextColorIndex": 3
+}

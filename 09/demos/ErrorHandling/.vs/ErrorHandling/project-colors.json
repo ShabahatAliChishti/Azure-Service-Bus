@@ -1,0 +1,31 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "d4077934-624a-4f03-adde-71fa54433423": {
+      "ProjectGuid": "d4077934-624a-4f03-adde-71fa54433423",
+      "DisplayName": "ErrorHandling.Sender",
+      "ColorIndex": 0
+    },
+    "d7b4b26b-b220-4844-a70f-723a9e48309c": {
+      "ProjectGuid": "d7b4b26b-b220-4844-a70f-723a9e48309c",
+      "DisplayName": "ErrorHandling.Receiver",
+      "ColorIndex": 1
+    },
+    "7c630f45-5164-4ada-9d64-9306f1a8aedd": {
+      "ProjectGuid": "7c630f45-5164-4ada-9d64-9306f1a8aedd",
+      "DisplayName": "ErrorHandling.DeadLetterReceiver",
+      "ColorIndex": 2
+    },
+    "37fac1c2-ff55-46c0-a75f-63190edd36f1": {
+      "ProjectGuid": "37fac1c2-ff55-46c0-a75f-63190edd36f1",
+      "DisplayName": "ErrorHandling.Config",
+      "ColorIndex": 3
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    }
+  },
+  "NextColorIndex": 4
+}

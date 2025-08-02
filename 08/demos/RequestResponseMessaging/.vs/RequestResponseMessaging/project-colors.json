@@ -1,0 +1,21 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "92a8f4e0-95a5-4277-bfce-25688c9f9524": {
+      "ProjectGuid": "92a8f4e0-95a5-4277-bfce-25688c9f9524",
+      "DisplayName": "RequestResponseMessaging.Client",
+      "ColorIndex": 0
+    },
+    "5f1f0dcd-6bb8-40fa-8f35-7c645a131bd0": {
+      "ProjectGuid": "5f1f0dcd-6bb8-40fa-8f35-7c645a131bd0",
+      "DisplayName": "RequestResponseMessaging.Server",
+      "ColorIndex": 1
+    },
+    "2bd5d455-61c0-4627-9cf1-7180575dbcde": {
+      "ProjectGuid": "2bd5d455-61c0-4627-9cf1-7180575dbcde",
+      "DisplayName": "RequestResponseMessaging.Config",
+      "ColorIndex": 2
+    }
+  },
+  "NextColorIndex": 3
+}

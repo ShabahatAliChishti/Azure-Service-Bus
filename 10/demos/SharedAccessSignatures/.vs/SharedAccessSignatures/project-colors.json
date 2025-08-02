@@ -1,0 +1,16 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "e7eb9e76-58fa-42cb-8571-cbef09bd64aa": {
+      "ProjectGuid": "e7eb9e76-58fa-42cb-8571-cbef09bd64aa",
+      "DisplayName": "SharedAccessSignatures",
+      "ColorIndex": 0
+    },
+    "c9bb246d-083f-4dc9-b063-f37f942a9df0": {
+      "ProjectGuid": "c9bb246d-083f-4dc9-b063-f37f942a9df0",
+      "DisplayName": "SharedAccessSignatures",
+      "ColorIndex": 1
+    }
+  },
+  "NextColorIndex": 2
+}

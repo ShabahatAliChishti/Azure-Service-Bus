@@ -1,0 +1,10 @@
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\bin\Debug\netcoreapp3.1\ErrorHandling.Config.deps.json
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\bin\Debug\netcoreapp3.1\ErrorHandling.Config.dll
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\bin\Debug\netcoreapp3.1\ErrorHandling.Config.pdb
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\obj\Debug\netcoreapp3.1\ErrorHandling.Config.csproj.AssemblyReference.cache
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\obj\Debug\netcoreapp3.1\ErrorHandling.Config.GeneratedMSBuildEditorConfig.editorconfig
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\obj\Debug\netcoreapp3.1\ErrorHandling.Config.AssemblyInfoInputs.cache
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\obj\Debug\netcoreapp3.1\ErrorHandling.Config.AssemblyInfo.cs
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\obj\Debug\netcoreapp3.1\ErrorHandling.Config.csproj.CoreCompileInputs.cache
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\obj\Debug\netcoreapp3.1\ErrorHandling.Config.dll
+C:\Demos\ServiceBus\ASBID\ErrorHandling\ErrorHandling.Config\obj\Debug\netcoreapp3.1\ErrorHandling.Config.pdb

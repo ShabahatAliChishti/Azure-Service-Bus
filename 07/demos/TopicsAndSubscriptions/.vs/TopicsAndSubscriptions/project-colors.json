@@ -1,0 +1,21 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "81b34c6c-44f4-4471-80d9-191c9e17cb4c": {
+      "ProjectGuid": "81b34c6c-44f4-4471-80d9-191c9e17cb4c",
+      "DisplayName": "TopicsAndSubscriptions",
+      "ColorIndex": 0
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    },
+    "fc3a8662-c3a3-4c6e-9265-73225cd70f3e": {
+      "ProjectGuid": "fc3a8662-c3a3-4c6e-9265-73225cd70f3e",
+      "DisplayName": "TopicsAndSubscriptions.WireTap",
+      "ColorIndex": 1
+    }
+  },
+  "NextColorIndex": 2
+}

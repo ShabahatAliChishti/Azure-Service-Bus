@@ -1,0 +1,10 @@
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\bin\Debug\netcoreapp3.1\RequestResponseMessaging.Config.deps.json
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\bin\Debug\netcoreapp3.1\RequestResponseMessaging.Config.dll
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\bin\Debug\netcoreapp3.1\RequestResponseMessaging.Config.pdb
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\obj\Debug\netcoreapp3.1\RequestResponseMessaging.Config.GeneratedMSBuildEditorConfig.editorconfig
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\obj\Debug\netcoreapp3.1\RequestResponseMessaging.Config.AssemblyInfoInputs.cache
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\obj\Debug\netcoreapp3.1\RequestResponseMessaging.Config.AssemblyInfo.cs
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\obj\Debug\netcoreapp3.1\RequestResponseMessaging.Config.csproj.CoreCompileInputs.cache
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\obj\Debug\netcoreapp3.1\RequestResponseMessaging.Config.dll
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\obj\Debug\netcoreapp3.1\RequestResponseMessaging.Config.pdb
+C:\Demos\ServiceBus\ASBID\RequestResponseMessaging\RequestResponseMessaging.Config\obj\Debug\netcoreapp3.1\RequestResponseMessaging.Config.csproj.AssemblyReference.cache

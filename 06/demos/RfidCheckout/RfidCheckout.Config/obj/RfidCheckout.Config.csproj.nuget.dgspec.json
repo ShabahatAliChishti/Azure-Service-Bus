@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\PluralSight\\Courses\\ASBID\\Demos\\06\\RfidCheckout\\RfidCheckout.Config\\RfidCheckout.Config.csproj": {}
+  },
+  "projects": {
+    "C:\\PluralSight\\Courses\\ASBID\\Demos\\06\\RfidCheckout\\RfidCheckout.Config\\RfidCheckout.Config.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\PluralSight\\Courses\\ASBID\\Demos\\06\\RfidCheckout\\RfidCheckout.Config\\RfidCheckout.Config.csproj",
+        "projectName": "RfidCheckout.Config",
+        "projectPath": "C:\\PluralSight\\Courses\\ASBID\\Demos\\06\\RfidCheckout\\RfidCheckout.Config\\RfidCheckout.Config.csproj",
+        "packagesPath": "C:\\Users\\alans\\.nuget\\packages\\",
+        "outputPath": "C:\\PluralSight\\Courses\\ASBID\\Demos\\06\\RfidCheckout\\RfidCheckout.Config\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\alans\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.1": {
+            "targetAlias": "netcoreapp3.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.1": {
+          "targetAlias": "netcoreapp3.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "40116d85-c976-4d21-99d0-27bf46cc85b9": {
+      "ProjectGuid": "40116d85-c976-4d21-99d0-27bf46cc85b9",
+      "DisplayName": "ServiceBusManagementConsole",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}
